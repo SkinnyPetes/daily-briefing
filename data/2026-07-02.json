@@ -1,0 +1,173 @@
+{
+  "date": "2026-07-02",
+  "market": {
+    "BTC": { "price": 60336, "change": 3.1 },
+    "ETH": { "price": 1620, "change": 3.1 },
+    "SOL": { "price": 77.74, "change": 6.2 },
+    "XRP": { "price": 1.04, "change": null, "note": "CLARITY Act deadline Jul 4" }
+  },
+  "ai": {
+    "news": [
+      {
+        "title": "Anthropic launches Claude Sonnet 5 as default for all users",
+        "summary": "Most agentic Sonnet ever, performs close to Opus 4.8, introductory pricing through Aug 31",
+        "source": "JDSupra",
+        "url": "https://www.jdsupra.com/legalnews/ai-today-in-5-july-1-2026-the-anthrop-96601/"
+      },
+      {
+        "title": "Google releases Gemini 3.1 Flash Image & 3 Pro Image",
+        "summary": "Two new image-gen models; Gemini 3.5 Pro delayed to July after enterprise feedback",
+        "source": "LLM Stats",
+        "url": "https://llm-stats.com/ai-news"
+      },
+      {
+        "title": "California deploys AI assistant Poppy across 67 departments",
+        "summary": "Largest US government AI deployment, 2,800+ employees, full statewide rollout in July",
+        "source": "TechStartups",
+        "url": "https://techstartups.com/2026/07/01/top-tech-news-today-july-1-2026/"
+      },
+      {
+        "title": "Reflection AI signs $6.3B compute lease at SpaceX Colossus 2",
+        "summary": "$150M/month for Nvidia GB300 chips through 2029, Memphis Tennessee facility",
+        "source": "BuildFastWithAI",
+        "url": "https://www.buildfastwithai.com/blogs/ai-news-today-july-1-2026"
+      }
+    ],
+    "funding": [
+      {
+        "company": "Together AI",
+        "round": "Series C",
+        "amount": "$800M",
+        "summary": "Post-$8.3B valuation, enterprise open-source model training & inference platform",
+        "source": "TechStartups",
+        "url": "https://techstartups.com/2026/07/01/venture-capital-startup-funding-roundup-july-1-2026/"
+      },
+      {
+        "company": "LeapXpert",
+        "round": "Growth",
+        "amount": "$180M",
+        "summary": "Enterprise communications compliance & AI software",
+        "source": "TechStartups",
+        "url": "https://techstartups.com/2026/06/30/venture-capital-startup-funding-roundup-june-30-2026/"
+      },
+      {
+        "company": "Higharc",
+        "round": "Series C",
+        "amount": "$95M",
+        "summary": "AI-powered homebuilding design-to-construction, led by Insight Partners",
+        "source": "TechStartups",
+        "url": "https://techstartups.com/2026/06/30/venture-capital-startup-funding-roundup-june-30-2026/"
+      },
+      {
+        "company": "Oxmiq",
+        "round": "Seed",
+        "amount": "$35M",
+        "summary": "Unified GPU+CPU+TPU chip architecture",
+        "source": "TechStartups",
+        "url": "https://techstartups.com/2026/06/30/venture-capital-startup-funding-roundup-june-30-2026/"
+      }
+    ],
+    "policy": [
+      {
+        "title": "EU AI Act full enforcement Aug 2, 2026",
+        "summary": "Transparency & high-risk AI rules take full effect in 31 days",
+        "source": "European Commission",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      },
+      {
+        "title": "Colorado AI Act now in effect (June 30)",
+        "summary": "New responsibilities for AI developers & deployers on automated decision-making",
+        "source": "Gunderson Dettmer",
+        "url": "https://www.gunder.com/en/news-insights/insights/2026-ai-laws-update-key-regulations-and-practical-guidance"
+      },
+      {
+        "title": "UN launches AI for Good Global Commission",
+        "summary": "First meeting July 8 in Geneva, experts warn governance window may be closing",
+        "source": "UN News",
+        "url": "https://news.un.org/en/story/2026/07/1167848"
+      }
+    ]
+  },
+  "crypto": {
+    "news": [
+      {
+        "title": "BTC spot ETF outflows hit record $4.51B in June",
+        "summary": "BlackRock iShares Bitcoin Trust led outflows, highest monthly cash outflow since inception",
+        "source": "The Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/07/01/crypto-market-today-july-1-fed-comments-lift-bitcoin-above-usd60-000/"
+      },
+      {
+        "title": "Ethereum Glamsterdam upgrade confirmed for H2 2026",
+        "summary": "First hard fork targeting base layer throughput since The Merge",
+        "source": "Crypto.com",
+        "url": "https://crypto.com/us/market-updates/best-crypto-july-2026"
+      },
+      {
+        "title": "Solana Alpenglow upgrade may ship Q3 2026",
+        "summary": "Cuts finality from ~12.8s to 150ms, confirmed by co-founder Anatoly Yakovenko",
+        "source": "Crypto.com",
+        "url": "https://crypto.com/us/market-updates/best-crypto-july-2026"
+      },
+      {
+        "title": "Fed Chair Warsh signals lower inflation risk",
+        "summary": "Comments lifted BTC above $60K, broad market recovery after bearish June close",
+        "source": "The Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/07/01/crypto-market-today-july-1-fed-comments-lift-bitcoin-above-usd60-000/"
+      }
+    ],
+    "funding": [
+      {
+        "company": "AI API Privacy project",
+        "round": "Series A",
+        "amount": "$65M",
+        "summary": "Dragonfly Capital, Coinbase Ventures, North Island Ventures",
+        "source": "CryptoRank",
+        "url": "https://crypto-fundraising.info/"
+      },
+      {
+        "company": "DeFi DEX Trading project",
+        "round": "Series B",
+        "amount": "$75M",
+        "summary": "Index Ventures, Union Square Ventures",
+        "source": "CryptoRank",
+        "url": "https://crypto-fundraising.info/"
+      },
+      {
+        "company": "Trace Finance",
+        "round": "Series A",
+        "amount": "$32M",
+        "summary": "Cross-border stablecoin payments infra, CoinFund, Coinbase Ventures, HAUN",
+        "source": "CryptoRank",
+        "url": "https://crypto-fundraising.info/"
+      },
+      {
+        "company": "a16z crypto",
+        "round": "New Fund",
+        "amount": "$2.2B",
+        "summary": "Continued aggressive deployment despite crypto market cooling",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/05/05/as-crypto-cools-a16zcrypto-raises-a-2-2b-fund/"
+      }
+    ],
+    "governance": [
+      {
+        "title": "ENS DAO — Security Council renewal blocked",
+        "summary": "Nick Johnson used ~50% voting power to veto; new 8-member council proposal, nominations until Jul 3",
+        "source": "Cryptopolitan",
+        "url": "https://www.cryptopolitan.com/ens-dao-governance-reform-proposal-drama/"
+      },
+      {
+        "title": "CLARITY Act — White House deadline July 4",
+        "summary": "Crypto regulatory clarity bill; Polymarket 2026 passage odds at 48%",
+        "source": "Forbes",
+        "url": "https://www.forbes.com/advisor/investing/cryptocurrency/top-10-cryptocurrencies/"
+      },
+      {
+        "title": "1inch DAO — 2026 governance operations proposal",
+        "summary": "Governance operations & support budget for 2026",
+        "source": "1inch Governance",
+        "url": "https://gov.1inch.network/t/1rc-2026-dao-governance-operations-and-support/925"
+      }
+    ]
+  }
+}

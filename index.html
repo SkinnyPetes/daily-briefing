@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Daily Briefing — AI & Crypto</title>
+<style>
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --surface-alt: #f5f5f4;
+  --text: #0c0c0b;
+  --text-secondary: #57534e;
+  --text-muted: #a8a29e;
+  --border: rgba(0,0,0,0.08);
+  --accent: #2563eb;
+  --green: #16a34a;
+  --red: #dc2626;
+  --purple: #7c3aed;
+  --teal: #0d9488;
+  --blue: #2563eb;
+  --amber: #d97706;
+  --radius: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0c0b;
+    --surface: #1c1c1a;
+    --surface-alt: #262624;
+    --text: #fafaf9;
+    --text-secondary: #a8a29e;
+    --text-muted: #6b6560;
+    --border: rgba(255,255,255,0.08);
+  }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: calc(80px + env(safe-area-inset-bottom));
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+  padding: 16px 0 12px;
+  border-bottom: 0.5px solid var(--border);
+  margin-bottom: 20px;
+}
+header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+header .subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+.date-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.date-nav button {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.date-nav button:hover { background: var(--surface-alt); }
+.date-nav button:disabled { opacity: 0.3; cursor: default; }
+.date-nav .current-date {
+  font-size: 15px;
+  font-weight: 500;
+  flex: 1;
+  text-align: center;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.market-card {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.market-card .symbol {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.market-card .price {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 4px 0 2px;
+  letter-spacing: -0.5px;
+}
+.market-card .change {
+  font-size: 13px;
+  font-weight: 500;
+}
+.market-card .change.up { color: var(--green); }
+.market-card .change.down { color: var(--red); }
+.market-card .note {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.section {
+  margin-bottom: 32px;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.section-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+}
+.section-icon.ai { background: rgba(37,99,235,0.1); }
+.section-icon.crypto { background: rgba(217,119,6,0.1); }
+.section-title {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+.category {
+  margin-bottom: 20px;
+}
+.category-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  padding-left: 2px;
+}
+.category-label.news { border-left: 3px solid var(--blue); padding-left: 10px; }
+.category-label.funding { border-left: 3px solid var(--green); padding-left: 10px; }
+.category-label.policy { border-left: 3px solid var(--purple); padding-left: 10px; }
+.category-label.governance { border-left: 3px solid var(--purple); padding-left: 10px; }
+
+.card {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  transition: background 0.15s;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+  color: inherit;
+}
+.card:hover { background: var(--surface-alt); }
+.card-title {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+.card-summary {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.card-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(22,163,74,0.1);
+  color: var(--green);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+}
+.empty-state .icon { font-size: 40px; margin-bottom: 12px; }
+.empty-state p { font-size: 15px; }
+
+.loading {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.tab-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--bg);
+  border-top: 0.5px solid var(--border);
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  padding: 8px 0;
+  padding-bottom: calc(8px + env(safe-area-inset-bottom));
+  z-index: 100;
+}
+.tab {
+  flex: 1;
+  max-width: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 0;
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  font-size: 11px;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+.tab.active { color: var(--accent); }
+.tab svg { width: 22px; height: 22px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>Daily Briefing</h1>
+    <div class="subtitle">AI & Crypto Industry Updates</div>
+  </header>
+
+  <div class="date-nav">
+    <button id="prevBtn" onclick="navigate(-1)">&larr;</button>
+    <div class="current-date" id="currentDate"></div>
+    <button id="nextBtn" onclick="navigate(1)">&rarr;</button>
+  </div>
+
+  <div id="content">
+    <div class="loading">Loading...</div>
+  </div>
+</div>
+
+<div class="tab-bar">
+  <button class="tab active" onclick="switchTab('all', this)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    All
+  </button>
+  <button class="tab" onclick="switchTab('ai', this)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a4 4 0 014 4v1a1 1 0 001 1h1a4 4 0 010 8h-1a1 1 0 00-1 1v1a4 4 0 01-8 0v-1a1 1 0 00-1-1H6a4 4 0 010-8h1a1 1 0 001-1V6a4 4 0 014-4z"/></svg>
+    AI
+  </button>
+  <button class="tab" onclick="switchTab('crypto', this)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 8h4.5a2.5 2.5 0 010 5H9V8zm0 5h5a2.5 2.5 0 010 5H9v-5z"/><path d="M11 6v2m2-2v2m-2 10v2m2-2v2"/></svg>
+    Crypto
+  </button>
+</div>
+
+<script>
+const DATA_DIR = 'data';
+let currentDate = null;
+let currentTab = 'all';
+let dataCache = {};
+let availableDates = [];
+
+async function init() {
+  try {
+    const res = await fetch(`${DATA_DIR}/index.json`);
+    if (res.ok) {
+      availableDates = await res.json();
+    }
+  } catch(e) {}
+
+  if (availableDates.length === 0) {
+    const today = formatDate(new Date());
+    try {
+      const res = await fetch(`${DATA_DIR}/${today}.json`);
+      if (res.ok) availableDates = [today];
+    } catch(e) {}
+  }
+
+  if (availableDates.length === 0) {
+    const d = new Date();
+    for (let i = 0; i < 30; i++) {
+      const ds = formatDate(d);
+      try {
+        const res = await fetch(`${DATA_DIR}/${ds}.json`);
+        if (res.ok) availableDates.push(ds);
+      } catch(e) {}
+      d.setDate(d.getDate() - 1);
+      if (availableDates.length >= 7) break;
+    }
+  }
+
+  availableDates.sort((a, b) => b.localeCompare(a));
+  currentDate = availableDates[0] || formatDate(new Date());
+  loadDate(currentDate);
+}
+
+function formatDate(d) {
+  return d.getFullYear() + '-' +
+    String(d.getMonth()+1).padStart(2,'0') + '-' +
+    String(d.getDate()).padStart(2,'0');
+}
+
+function displayDate(ds) {
+  const d = new Date(ds + 'T12:00:00');
+  const weekdays = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  return `${d.getMonth()+1}/${d.getDate()} ${weekdays[d.getDay()]}`;
+}
+
+async function loadDate(ds) {
+  currentDate = ds;
+  document.getElementById('currentDate').textContent = displayDate(ds);
+  updateNav();
+
+  if (dataCache[ds]) {
+    render(dataCache[ds]);
+    return;
+  }
+
+  document.getElementById('content').innerHTML = '<div class="loading">Loading...</div>';
+  try {
+    const res = await fetch(`${DATA_DIR}/${ds}.json`);
+    if (!res.ok) throw new Error('not found');
+    const data = await res.json();
+    dataCache[ds] = data;
+    render(data);
+  } catch(e) {
+    document.getElementById('content').innerHTML =
+      '<div class="empty-state"><div class="icon">📭</div><p>No data for this date</p></div>';
+  }
+}
+
+function navigate(dir) {
+  const idx = availableDates.indexOf(currentDate);
+  const newIdx = idx - dir;
+  if (newIdx >= 0 && newIdx < availableDates.length) {
+    loadDate(availableDates[newIdx]);
+  }
+}
+
+function updateNav() {
+  const idx = availableDates.indexOf(currentDate);
+  document.getElementById('nextBtn').disabled = idx <= 0;
+  document.getElementById('prevBtn').disabled = idx >= availableDates.length - 1;
+}
+
+function switchTab(tab, el) {
+  currentTab = tab;
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  if (dataCache[currentDate]) render(dataCache[currentDate]);
+}
+
+function render(data) {
+  let html = '';
+
+  if (data.market && (currentTab === 'all' || currentTab === 'crypto')) {
+    html += '<div class="market-grid">';
+    for (const [sym, info] of Object.entries(data.market)) {
+      const price = typeof info.price === 'number'
+        ? '$' + info.price.toLocaleString('en-US', {minimumFractionDigits: info.price < 10 ? 2 : 0, maximumFractionDigits: info.price < 10 ? 2 : 0})
+        : info.price;
+      html += `<div class="market-card">
+        <div class="symbol">${sym}</div>
+        <div class="price">${price}</div>`;
+      if (info.change !== null && info.change !== undefined) {
+        const cls = info.change >= 0 ? 'up' : 'down';
+        const sign = info.change >= 0 ? '+' : '';
+        html += `<div class="change ${cls}">${sign}${info.change}%</div>`;
+      }
+      if (info.note) {
+        html += `<div class="note">${esc(info.note)}</div>`;
+      }
+      html += '</div>';
+    }
+    html += '</div>';
+  }
+
+  if (currentTab === 'all' || currentTab === 'ai') {
+    html += renderSection('ai', 'AI', data.ai);
+  }
+  if (currentTab === 'all' || currentTab === 'crypto') {
+    html += renderSection('crypto', 'Crypto', data.crypto);
+  }
+
+  document.getElementById('content').innerHTML = html || '<div class="empty-state"><div class="icon">📭</div><p>No data</p></div>';
+}
+
+function renderSection(type, label, sectionData) {
+  if (!sectionData) return '';
+  let html = `<div class="section">
+    <div class="section-header">
+      <div class="section-icon ${type}">${type === 'ai' ? '🤖' : '🪙'}</div>
+      <div class="section-title">${label}</div>
+    </div>`;
+
+  if (sectionData.news && sectionData.news.length) {
+    html += `<div class="category">
+      <div class="category-label news">News</div>`;
+    for (const item of sectionData.news) {
+      html += renderNewsCard(item);
+    }
+    html += '</div>';
+  }
+
+  if (sectionData.funding && sectionData.funding.length) {
+    html += `<div class="category">
+      <div class="category-label funding">Funding</div>`;
+    for (const item of sectionData.funding) {
+      html += renderFundingCard(item);
+    }
+    html += '</div>';
+  }
+
+  if (sectionData.policy && sectionData.policy.length) {
+    html += `<div class="category">
+      <div class="category-label policy">Policy</div>`;
+    for (const item of sectionData.policy) {
+      html += renderNewsCard(item);
+    }
+    html += '</div>';
+  }
+
+  if (sectionData.governance && sectionData.governance.length) {
+    html += `<div class="category">
+      <div class="category-label governance">Governance</div>`;
+    for (const item of sectionData.governance) {
+      html += renderNewsCard(item);
+    }
+    html += '</div>';
+  }
+
+  html += '</div>';
+  return html;
+}
+
+function renderNewsCard(item) {
+  const tag = item.url ? 'a' : 'div';
+  const href = item.url ? ` href="${esc(item.url)}" target="_blank" rel="noopener"` : '';
+  return `<${tag} class="card"${href}>
+    <div class="card-title">${esc(item.title)}</div>
+    <div class="card-summary">${esc(item.summary)}</div>
+    <div class="card-meta"><span>${esc(item.source)}</span></div>
+  </${tag}>`;
+}
+
+function renderFundingCard(item) {
+  const tag = item.url ? 'a' : 'div';
+  const href = item.url ? ` href="${esc(item.url)}" target="_blank" rel="noopener"` : '';
+  return `<${tag} class="card"${href}>
+    <div class="card-title">${esc(item.company)}</div>
+    <div class="card-summary">${esc(item.summary)}</div>
+    <div class="card-meta">
+      <span class="card-badge">${esc(item.round)}</span>
+      <span style="font-weight:600;color:var(--text)">${esc(item.amount)}</span>
+      <span>${esc(item.source)}</span>
+    </div>
+  </${tag}>`;
+}
+
+function esc(s) {
+  if (!s) return '';
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+init();
+</script>
+
+</body>
+</html>
