@@ -56,8 +56,11 @@ header {
   padding: 16px 0 12px;
   border-bottom: 0.5px solid var(--border);
   margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
 }
-header h1 {
+header .header-left h1 {
   font-size: 20px;
   font-weight: 600;
   letter-spacing: -0.3px;
@@ -67,6 +70,17 @@ header .subtitle {
   color: var(--text-muted);
   margin-top: 2px;
 }
+.settings-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  font-size: 20px;
+  line-height: 1;
+  transition: color 0.15s;
+}
+.settings-btn:hover { color: var(--text); }
 .date-nav {
   display: flex;
   align-items: center;
@@ -91,7 +105,6 @@ header .subtitle {
   flex: 1;
   text-align: center;
 }
-
 .market-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
@@ -104,129 +117,65 @@ header .subtitle {
   border-radius: var(--radius);
   padding: 14px 16px;
 }
-.market-card .symbol {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-.market-card .price {
-  font-size: 22px;
-  font-weight: 600;
-  margin: 4px 0 2px;
-  letter-spacing: -0.5px;
-}
-.market-card .change {
-  font-size: 13px;
-  font-weight: 500;
-}
+.market-card .symbol { font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+.market-card .price { font-size: 22px; font-weight: 600; margin: 4px 0 2px; letter-spacing: -0.5px; }
+.market-card .change { font-size: 13px; font-weight: 500; }
 .market-card .change.up { color: var(--green); }
 .market-card .change.down { color: var(--red); }
-.market-card .note {
-  font-size: 12px;
-  color: var(--text-muted);
-}
-
-.section {
-  margin-bottom: 32px;
-}
-.section-header {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 16px;
-}
-.section-icon {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 15px;
-}
+.market-card .note { font-size: 12px; color: var(--text-muted); }
+.section { margin-bottom: 32px; }
+.section-header { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 15px; }
 .section-icon.ai { background: rgba(37,99,235,0.1); }
 .section-icon.crypto { background: rgba(217,119,6,0.1); }
-.section-title {
-  font-size: 17px;
-  font-weight: 600;
-  letter-spacing: -0.2px;
-}
-
-.category {
-  margin-bottom: 20px;
-}
-.category-label {
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-  color: var(--text-muted);
-  margin-bottom: 10px;
-  padding-left: 2px;
-}
+.section-title { font-size: 17px; font-weight: 600; letter-spacing: -0.2px; }
+.category { margin-bottom: 20px; }
+.category-label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); margin-bottom: 10px; padding-left: 2px; }
 .category-label.news { border-left: 3px solid var(--blue); padding-left: 10px; }
 .category-label.funding { border-left: 3px solid var(--green); padding-left: 10px; }
 .category-label.policy { border-left: 3px solid var(--purple); padding-left: 10px; }
 .category-label.governance { border-left: 3px solid var(--purple); padding-left: 10px; }
-
 .card {
   background: var(--surface);
   border: 0.5px solid var(--border);
   border-radius: var(--radius);
   padding: 14px 16px;
   margin-bottom: 8px;
-  transition: background 0.15s;
-  cursor: pointer;
   text-decoration: none;
   display: block;
   color: inherit;
+  position: relative;
 }
-.card:hover { background: var(--surface-alt); }
-.card-title {
-  font-size: 15px;
-  font-weight: 500;
-  margin-bottom: 4px;
-  line-height: 1.4;
+.card-title { font-size: 15px; font-weight: 500; margin-bottom: 4px; line-height: 1.4; padding-right: 40px; }
+.card-summary { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+.card-meta { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12px; color: var(--text-muted); }
+.card-badge { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 6px; background: rgba(22,163,74,0.1); color: var(--green); }
+.card-actions {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  gap: 4px;
 }
-.card-summary {
-  font-size: 13px;
-  color: var(--text-secondary);
-  line-height: 1.5;
-}
-.card-meta {
+.draft-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 0.5px solid var(--border);
+  background: var(--bg);
+  color: var(--text-muted);
+  cursor: pointer;
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin-top: 8px;
-  font-size: 12px;
-  color: var(--text-muted);
+  justify-content: center;
+  font-size: 14px;
+  transition: all 0.15s;
 }
-.card-badge {
-  font-size: 11px;
-  font-weight: 600;
-  padding: 2px 8px;
-  border-radius: 6px;
-  background: rgba(22,163,74,0.1);
-  color: var(--green);
-}
-
-.empty-state {
-  text-align: center;
-  padding: 60px 20px;
-  color: var(--text-muted);
-}
+.draft-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+.empty-state { text-align: center; padding: 60px 20px; color: var(--text-muted); }
 .empty-state .icon { font-size: 40px; margin-bottom: 12px; }
 .empty-state p { font-size: 15px; }
-
-.loading {
-  text-align: center;
-  padding: 80px 20px;
-  color: var(--text-muted);
-  font-size: 14px;
-}
-
+.loading { text-align: center; padding: 80px 20px; color: var(--text-muted); font-size: 14px; }
 .tab-bar {
   position: fixed;
   bottom: 0;
@@ -258,14 +207,232 @@ header .subtitle {
 }
 .tab.active { color: var(--accent); }
 .tab svg { width: 22px; height: 22px; }
+
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 200;
+  align-items: flex-end;
+  justify-content: center;
+}
+.overlay.open { display: flex; }
+.drawer {
+  background: var(--bg);
+  border-radius: 16px 16px 0 0;
+  width: 100%;
+  max-width: 680px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 20px;
+  padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  animation: slideUp 0.25s ease-out;
+}
+@keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.drawer-title { font-size: 17px; font-weight: 600; }
+.drawer-close {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 22px;
+  cursor: pointer;
+  padding: 4px;
+  line-height: 1;
+}
+.drawer-close:hover { color: var(--text); }
+.drawer-topic {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  background: var(--surface-alt);
+  border-radius: 8px;
+  line-height: 1.5;
+}
+.format-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.format-btn {
+  flex: 1;
+  padding: 10px;
+  border: 0.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.15s;
+}
+.format-btn.active { border-color: var(--accent); background: rgba(37,99,235,0.08); color: var(--accent); }
+.format-btn:hover { background: var(--surface-alt); }
+.tone-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.tone-btn {
+  padding: 6px 14px;
+  border: 0.5px solid var(--border);
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.tone-btn.active { border-color: var(--accent); background: rgba(37,99,235,0.08); color: var(--accent); }
+.lang-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.lang-btn {
+  padding: 6px 14px;
+  border: 0.5px solid var(--border);
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.lang-btn.active { border-color: var(--accent); background: rgba(37,99,235,0.08); color: var(--accent); }
+.generate-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.generate-btn:hover { opacity: 0.9; }
+.generate-btn:disabled { opacity: 0.5; cursor: default; }
+.output-area {
+  margin-top: 20px;
+  display: none;
+}
+.output-area.visible { display: block; }
+.output-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.output-box {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--text);
+  position: relative;
+  min-height: 80px;
+}
+.output-box .streaming-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 16px;
+  background: var(--accent);
+  vertical-align: text-bottom;
+  animation: blink 0.8s infinite;
+}
+@keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+.output-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.copy-btn, .retry-btn {
+  padding: 8px 16px;
+  border: 0.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.copy-btn:hover, .retry-btn:hover { background: var(--surface-alt); }
+
+.settings-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 300;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.settings-overlay.open { display: flex; }
+.settings-panel {
+  background: var(--bg);
+  border-radius: 16px;
+  width: 100%;
+  max-width: 440px;
+  padding: 24px;
+  animation: fadeIn 0.2s ease-out;
+}
+@keyframes fadeIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+.settings-panel h2 { font-size: 17px; font-weight: 600; margin-bottom: 4px; }
+.settings-panel .desc { font-size: 13px; color: var(--text-secondary); margin-bottom: 16px; line-height: 1.5; }
+.settings-panel label { font-size: 13px; font-weight: 500; color: var(--text-secondary); display: block; margin-bottom: 6px; }
+.settings-panel input[type="password"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 0.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+  font-family: monospace;
+  outline: none;
+}
+.settings-panel input[type="password"]:focus { border-color: var(--accent); }
+.settings-actions { display: flex; gap: 8px; margin-top: 20px; justify-content: flex-end; }
+.settings-actions button {
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+}
+.btn-cancel { background: var(--surface); border: 0.5px solid var(--border); color: var(--text); }
+.btn-save { background: var(--accent); border: none; color: #fff; }
+.key-status { font-size: 12px; margin-top: 8px; }
+.key-status.ok { color: var(--green); }
+.key-status.missing { color: var(--text-muted); }
 </style>
 </head>
 <body>
 
 <div class="container">
   <header>
-    <h1>Daily Briefing</h1>
-    <div class="subtitle">AI & Crypto Industry Updates</div>
+    <div class="header-left">
+      <h1>Daily Briefing</h1>
+      <div class="subtitle">AI & Crypto Industry Updates</div>
+    </div>
+    <button class="settings-btn" onclick="openSettings()" title="Settings">&#9881;</button>
   </header>
 
   <div class="date-nav">
@@ -294,19 +461,76 @@ header .subtitle {
   </button>
 </div>
 
+<div class="overlay" id="draftOverlay" onclick="if(event.target===this)closeDraft()">
+  <div class="drawer">
+    <div class="drawer-header">
+      <div class="drawer-title">Generate draft</div>
+      <button class="drawer-close" onclick="closeDraft()">&times;</button>
+    </div>
+    <div class="drawer-topic" id="draftTopic"></div>
+
+    <div style="font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;color:var(--text-muted);margin-bottom:8px;">Format</div>
+    <div class="format-row">
+      <button class="format-btn active" data-format="tweet" onclick="pickFormat(this)">Tweet</button>
+      <button class="format-btn" data-format="thread" onclick="pickFormat(this)">Thread</button>
+      <button class="format-btn" data-format="blog" onclick="pickFormat(this)">Blog post</button>
+    </div>
+
+    <div style="font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;color:var(--text-muted);margin-bottom:8px;">Tone</div>
+    <div class="tone-row">
+      <button class="tone-btn active" data-tone="professional" onclick="pickTone(this)">Professional</button>
+      <button class="tone-btn" data-tone="casual" onclick="pickTone(this)">Casual</button>
+      <button class="tone-btn" data-tone="hot-take" onclick="pickTone(this)">Hot take</button>
+      <button class="tone-btn" data-tone="analytical" onclick="pickTone(this)">Analytical</button>
+    </div>
+
+    <div style="font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;color:var(--text-muted);margin-bottom:8px;">Language</div>
+    <div class="lang-row">
+      <button class="lang-btn active" data-lang="en" onclick="pickLang(this)">English</button>
+      <button class="lang-btn" data-lang="zh" onclick="pickLang(this)">Chinese</button>
+    </div>
+
+    <button class="generate-btn" id="generateBtn" onclick="generateDraft()">Generate</button>
+
+    <div class="output-area" id="outputArea">
+      <div class="output-label">Draft</div>
+      <div class="output-box" id="outputBox"></div>
+      <div class="output-actions">
+        <button class="copy-btn" onclick="copyDraft()">Copy</button>
+        <button class="retry-btn" onclick="generateDraft()">Regenerate</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="settings-overlay" id="settingsOverlay" onclick="if(event.target===this)closeSettings()">
+  <div class="settings-panel">
+    <h2>Settings</h2>
+    <div class="desc">Enter your Anthropic API key to enable AI-powered draft generation. The key is stored only in your browser's local storage.</div>
+    <label for="apiKeyInput">Anthropic API key</label>
+    <input type="password" id="apiKeyInput" placeholder="sk-ant-..." />
+    <div class="key-status" id="keyStatus"></div>
+    <div class="settings-actions">
+      <button class="btn-cancel" onclick="closeSettings()">Cancel</button>
+      <button class="btn-save" onclick="saveApiKey()">Save</button>
+    </div>
+  </div>
+</div>
+
 <script>
 const DATA_DIR = 'data';
 let currentDate = null;
 let currentTab = 'all';
 let dataCache = {};
 let availableDates = [];
+let draftState = { title: '', summary: '', source: '', url: '', format: 'tweet', tone: 'professional', lang: 'en' };
+let abortCtrl = null;
+let cardItems = [];
 
 async function init() {
   try {
     const res = await fetch(`${DATA_DIR}/index.json`);
-    if (res.ok) {
-      availableDates = await res.json();
-    }
+    if (res.ok) availableDates = await res.json();
   } catch(e) {}
 
   if (availableDates.length === 0) {
@@ -321,10 +545,7 @@ async function init() {
     const d = new Date();
     for (let i = 0; i < 30; i++) {
       const ds = formatDate(d);
-      try {
-        const res = await fetch(`${DATA_DIR}/${ds}.json`);
-        if (res.ok) availableDates.push(ds);
-      } catch(e) {}
+      try { const res = await fetch(`${DATA_DIR}/${ds}.json`); if (res.ok) availableDates.push(ds); } catch(e) {}
       d.setDate(d.getDate() - 1);
       if (availableDates.length >= 7) break;
     }
@@ -333,14 +554,12 @@ async function init() {
   availableDates.sort((a, b) => b.localeCompare(a));
   currentDate = availableDates[0] || formatDate(new Date());
   loadDate(currentDate);
+  updateKeyStatus();
 }
 
 function formatDate(d) {
-  return d.getFullYear() + '-' +
-    String(d.getMonth()+1).padStart(2,'0') + '-' +
-    String(d.getDate()).padStart(2,'0');
+  return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
 }
-
 function displayDate(ds) {
   const d = new Date(ds + 'T12:00:00');
   const weekdays = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -351,12 +570,7 @@ async function loadDate(ds) {
   currentDate = ds;
   document.getElementById('currentDate').textContent = displayDate(ds);
   updateNav();
-
-  if (dataCache[ds]) {
-    render(dataCache[ds]);
-    return;
-  }
-
+  if (dataCache[ds]) { render(dataCache[ds]); return; }
   document.getElementById('content').innerHTML = '<div class="loading">Loading...</div>';
   try {
     const res = await fetch(`${DATA_DIR}/${ds}.json`);
@@ -365,25 +579,20 @@ async function loadDate(ds) {
     dataCache[ds] = data;
     render(data);
   } catch(e) {
-    document.getElementById('content').innerHTML =
-      '<div class="empty-state"><div class="icon">📭</div><p>No data for this date</p></div>';
+    document.getElementById('content').innerHTML = '<div class="empty-state"><div class="icon">📭</div><p>No data for this date</p></div>';
   }
 }
 
 function navigate(dir) {
   const idx = availableDates.indexOf(currentDate);
   const newIdx = idx - dir;
-  if (newIdx >= 0 && newIdx < availableDates.length) {
-    loadDate(availableDates[newIdx]);
-  }
+  if (newIdx >= 0 && newIdx < availableDates.length) loadDate(availableDates[newIdx]);
 }
-
 function updateNav() {
   const idx = availableDates.indexOf(currentDate);
   document.getElementById('nextBtn').disabled = idx <= 0;
   document.getElementById('prevBtn').disabled = idx >= availableDates.length - 1;
 }
-
 function switchTab(tab, el) {
   currentTab = tab;
   document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
@@ -392,92 +601,66 @@ function switchTab(tab, el) {
 }
 
 function render(data) {
+  cardItems = [];
   let html = '';
-
   if (data.market && (currentTab === 'all' || currentTab === 'crypto')) {
     html += '<div class="market-grid">';
     for (const [sym, info] of Object.entries(data.market)) {
       const price = typeof info.price === 'number'
         ? '$' + info.price.toLocaleString('en-US', {minimumFractionDigits: info.price < 10 ? 2 : 0, maximumFractionDigits: info.price < 10 ? 2 : 0})
         : info.price;
-      html += `<div class="market-card">
-        <div class="symbol">${sym}</div>
-        <div class="price">${price}</div>`;
+      html += `<div class="market-card"><div class="symbol">${sym}</div><div class="price">${price}</div>`;
       if (info.change !== null && info.change !== undefined) {
-        const cls = info.change >= 0 ? 'up' : 'down';
-        const sign = info.change >= 0 ? '+' : '';
-        html += `<div class="change ${cls}">${sign}${info.change}%</div>`;
+        html += `<div class="change ${info.change >= 0 ? 'up' : 'down'}">${info.change >= 0 ? '+' : ''}${info.change}%</div>`;
       }
-      if (info.note) {
-        html += `<div class="note">${esc(info.note)}</div>`;
-      }
+      if (info.note) html += `<div class="note">${esc(info.note)}</div>`;
       html += '</div>';
     }
     html += '</div>';
   }
-
-  if (currentTab === 'all' || currentTab === 'ai') {
-    html += renderSection('ai', 'AI', data.ai);
-  }
-  if (currentTab === 'all' || currentTab === 'crypto') {
-    html += renderSection('crypto', 'Crypto', data.crypto);
-  }
-
+  if (currentTab === 'all' || currentTab === 'ai') html += renderSection('ai', 'AI', data.ai);
+  if (currentTab === 'all' || currentTab === 'crypto') html += renderSection('crypto', 'Crypto', data.crypto);
   document.getElementById('content').innerHTML = html || '<div class="empty-state"><div class="icon">📭</div><p>No data</p></div>';
 }
 
 function renderSection(type, label, sectionData) {
   if (!sectionData) return '';
-  let html = `<div class="section">
-    <div class="section-header">
-      <div class="section-icon ${type}">${type === 'ai' ? '🤖' : '🪙'}</div>
-      <div class="section-title">${label}</div>
-    </div>`;
-
+  let html = `<div class="section"><div class="section-header"><div class="section-icon ${type}">${type === 'ai' ? '🤖' : '🪙'}</div><div class="section-title">${label}</div></div>`;
   if (sectionData.news && sectionData.news.length) {
-    html += `<div class="category">
-      <div class="category-label news">News</div>`;
-    for (const item of sectionData.news) {
-      html += renderNewsCard(item);
-    }
+    html += `<div class="category"><div class="category-label news">News</div>`;
+    for (const item of sectionData.news) html += renderNewsCard(item);
     html += '</div>';
   }
-
   if (sectionData.funding && sectionData.funding.length) {
-    html += `<div class="category">
-      <div class="category-label funding">Funding</div>`;
-    for (const item of sectionData.funding) {
-      html += renderFundingCard(item);
-    }
+    html += `<div class="category"><div class="category-label funding">Funding</div>`;
+    for (const item of sectionData.funding) html += renderFundingCard(item);
     html += '</div>';
   }
-
   if (sectionData.policy && sectionData.policy.length) {
-    html += `<div class="category">
-      <div class="category-label policy">Policy</div>`;
-    for (const item of sectionData.policy) {
-      html += renderNewsCard(item);
-    }
+    html += `<div class="category"><div class="category-label policy">Policy</div>`;
+    for (const item of sectionData.policy) html += renderNewsCard(item);
     html += '</div>';
   }
-
   if (sectionData.governance && sectionData.governance.length) {
-    html += `<div class="category">
-      <div class="category-label governance">Governance</div>`;
-    for (const item of sectionData.governance) {
-      html += renderNewsCard(item);
-    }
+    html += `<div class="category"><div class="category-label governance">Governance</div>`;
+    for (const item of sectionData.governance) html += renderNewsCard(item);
     html += '</div>';
   }
-
   html += '</div>';
   return html;
+}
+
+function draftBtnHtml(title, summary, source, url) {
+  const idx = cardItems.length;
+  cardItems.push({title, summary, source, url});
+  return `<div class="card-actions"><button class="draft-btn" title="Generate draft" onclick="event.preventDefault();event.stopPropagation();openDraft(${idx})">&#9998;</button></div>`;
 }
 
 function renderNewsCard(item) {
   const tag = item.url ? 'a' : 'div';
   const href = item.url ? ` href="${esc(item.url)}" target="_blank" rel="noopener"` : '';
   return `<${tag} class="card"${href}>
+    ${draftBtnHtml(item.title, item.summary, item.source, item.url)}
     <div class="card-title">${esc(item.title)}</div>
     <div class="card-summary">${esc(item.summary)}</div>
     <div class="card-meta"><span>${esc(item.source)}</span></div>
@@ -485,9 +668,11 @@ function renderNewsCard(item) {
 }
 
 function renderFundingCard(item) {
+  const title = `${item.company} — ${item.round} — ${item.amount}`;
   const tag = item.url ? 'a' : 'div';
   const href = item.url ? ` href="${esc(item.url)}" target="_blank" rel="noopener"` : '';
   return `<${tag} class="card"${href}>
+    ${draftBtnHtml(title, item.summary, item.source, item.url)}
     <div class="card-title">${esc(item.company)}</div>
     <div class="card-summary">${esc(item.summary)}</div>
     <div class="card-meta">
@@ -500,7 +685,192 @@ function renderFundingCard(item) {
 
 function esc(s) {
   if (!s) return '';
-  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
+function openDraft(idx) {
+  const data = cardItems[idx];
+  draftState = { ...draftState, ...data };
+  document.getElementById('draftTopic').textContent = data.title + ' — ' + data.summary;
+  document.getElementById('outputArea').classList.remove('visible');
+  document.getElementById('outputBox').textContent = '';
+  document.getElementById('draftOverlay').classList.add('open');
+}
+function closeDraft() {
+  if (abortCtrl) { abortCtrl.abort(); abortCtrl = null; }
+  document.getElementById('draftOverlay').classList.remove('open');
+}
+function pickFormat(el) {
+  draftState.format = el.dataset.format;
+  el.parentElement.querySelectorAll('.format-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+}
+function pickTone(el) {
+  draftState.tone = el.dataset.tone;
+  el.parentElement.querySelectorAll('.tone-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+}
+function pickLang(el) {
+  draftState.lang = el.dataset.lang;
+  el.parentElement.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+}
+
+function buildPrompt() {
+  const { title, summary, source, url, format, tone, lang } = draftState;
+  const formatInstructions = {
+    tweet: 'Write a single tweet (max 280 characters). Be concise and punchy. Include 1-2 relevant hashtags at the end.',
+    thread: 'Write a Twitter thread of 3-5 tweets. Number each tweet (1/, 2/, etc). Each tweet should be under 280 characters. The first tweet should hook the reader. The last tweet should have a takeaway or call-to-action.',
+    blog: 'Write a short blog post (300-500 words). Include a compelling title, an opening hook, 2-3 key points with analysis, and a conclusion with your perspective. Use markdown formatting.'
+  };
+  const toneInstructions = {
+    professional: 'Use a professional, authoritative tone. Be informative and credible.',
+    casual: 'Use a casual, conversational tone. Be approachable and engaging, like talking to a friend.',
+    'hot-take': 'Use a bold, opinionated tone. Take a strong stance and be provocative (but not offensive). Be witty.',
+    analytical: 'Use an analytical, data-driven tone. Focus on implications, trends, and what this means for the industry.'
+  };
+  const langInstruction = lang === 'zh' ? 'Write entirely in Chinese (Simplified).' : 'Write entirely in English.';
+
+  return `You are a content creator specializing in AI and crypto industry commentary.
+
+Based on this news item:
+Title: ${title}
+Summary: ${summary}
+Source: ${source}
+${url ? `URL: ${url}` : ''}
+
+${formatInstructions[format]}
+
+${toneInstructions[tone]}
+
+${langInstruction}
+
+Output ONLY the content, no explanations or meta-commentary.`;
+}
+
+async function generateDraft() {
+  const apiKey = localStorage.getItem('anthropic_api_key');
+  if (!apiKey) {
+    openSettings();
+    return;
+  }
+
+  const btn = document.getElementById('generateBtn');
+  const outputArea = document.getElementById('outputArea');
+  const outputBox = document.getElementById('outputBox');
+  btn.disabled = true;
+  btn.textContent = 'Generating...';
+  outputArea.classList.add('visible');
+  outputBox.innerHTML = '<span class="streaming-cursor"></span>';
+
+  if (abortCtrl) abortCtrl.abort();
+  abortCtrl = new AbortController();
+
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-api-key': apiKey,
+        'anthropic-version': '2023-06-01',
+        'anthropic-dangerous-direct-browser-access': 'true'
+      },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1024,
+        stream: true,
+        messages: [{ role: 'user', content: buildPrompt() }]
+      }),
+      signal: abortCtrl.signal
+    });
+
+    if (!res.ok) {
+      const err = await res.json().catch(() => ({}));
+      throw new Error(err.error?.message || `API error ${res.status}`);
+    }
+
+    const reader = res.body.getReader();
+    const decoder = new TextDecoder();
+    let fullText = '';
+    let buffer = '';
+
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+      const lines = buffer.split('\n');
+      buffer = lines.pop();
+
+      for (const line of lines) {
+        if (!line.startsWith('data: ')) continue;
+        const data = line.slice(6);
+        if (data === '[DONE]') continue;
+        try {
+          const evt = JSON.parse(data);
+          if (evt.type === 'content_block_delta' && evt.delta?.text) {
+            fullText += evt.delta.text;
+            outputBox.textContent = fullText;
+          }
+        } catch(e) {}
+      }
+    }
+
+    outputBox.textContent = fullText;
+  } catch(e) {
+    if (e.name !== 'AbortError') {
+      outputBox.textContent = 'Error: ' + e.message;
+    }
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Generate';
+    abortCtrl = null;
+  }
+}
+
+async function copyDraft() {
+  const text = document.getElementById('outputBox').textContent;
+  try {
+    await navigator.clipboard.writeText(text);
+    const btn = event.target;
+    btn.textContent = 'Copied!';
+    setTimeout(() => btn.textContent = 'Copy', 1500);
+  } catch(e) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+  }
+}
+
+function openSettings() {
+  const key = localStorage.getItem('anthropic_api_key') || '';
+  document.getElementById('apiKeyInput').value = key;
+  document.getElementById('settingsOverlay').classList.add('open');
+}
+function closeSettings() {
+  document.getElementById('settingsOverlay').classList.remove('open');
+}
+function saveApiKey() {
+  const key = document.getElementById('apiKeyInput').value.trim();
+  if (key) {
+    localStorage.setItem('anthropic_api_key', key);
+  } else {
+    localStorage.removeItem('anthropic_api_key');
+  }
+  updateKeyStatus();
+  closeSettings();
+}
+function updateKeyStatus() {
+  const el = document.getElementById('keyStatus');
+  if (localStorage.getItem('anthropic_api_key')) {
+    el.textContent = 'API key saved';
+    el.className = 'key-status ok';
+  } else {
+    el.textContent = 'No API key set — draft generation requires an Anthropic API key';
+    el.className = 'key-status missing';
+  }
 }
 
 init();
