@@ -1,0 +1,151 @@
+{
+  "date": "2026-07-03",
+  "market": {
+    "BTC": { "price": 61499, "change": 2.26 },
+    "ETH": { "price": 1692, "change": 4.6 },
+    "SOL": { "price": 80.71, "change": 4.49 },
+    "XRP": { "price": 1.09, "change": 3.15 }
+  },
+  "ai": {
+    "news": [
+      {
+        "title": "Fable 5 returns online after US export controls lifted",
+        "summary": "US Dept of Commerce lifted June 12 export controls on June 30; Fable 5 now available globally on Claude.ai, API, Code & Cowork",
+        "source": "BuildFastWithAI",
+        "url": "https://www.buildfastwithai.com/blogs/ai-news-today-july-3-2026"
+      },
+      {
+        "title": "June jobs report shows only 57K added, AI impact cited",
+        "summary": "Sharply below 185K consensus; lowest since 2024 slowdown. AI tools eliminating entry-level knowledge work at accelerating pace",
+        "source": "BuildFastWithAI",
+        "url": "https://www.buildfastwithai.com/blogs/ai-news-today-july-3-2026"
+      },
+      {
+        "title": "White House finalizing voluntary AI frontier model standards",
+        "summary": "Advanced talks with AI companies; announcement possible week of July 7",
+        "source": "BuildFastWithAI",
+        "url": "https://www.buildfastwithai.com/blogs/ai-news-today-july-3-2026"
+      },
+      {
+        "title": "UN Global Dialogue on AI Governance begins July 6 in Geneva",
+        "summary": "Member states to discuss international approaches to managing AI technology",
+        "source": "UN News",
+        "url": "https://news.un.org/en/story/2026/07/1167848"
+      }
+    ],
+    "funding": [
+      {
+        "company": "TwelveLabs",
+        "round": "Series B",
+        "amount": "$100M",
+        "summary": "Video understanding AI, led by NEA",
+        "source": "Crunchbase",
+        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-energy-biotech-joulent/"
+      },
+      {
+        "company": "Together AI",
+        "round": "Series C",
+        "amount": "$800M",
+        "summary": "Open-source model training platform, led by Aramco Ventures",
+        "source": "AI Funding Tracker",
+        "url": "https://aifundingtracker.com/ai-startup-funding-news-today/"
+      },
+      {
+        "company": "OpenAI",
+        "round": "Late Stage",
+        "amount": "$110B",
+        "summary": "Finalized at $730B valuation, largest private funding round in history",
+        "source": "AI Funding Tracker",
+        "url": "https://aifundingtracker.com/ai-startup-funding-news-today/"
+      }
+    ],
+    "policy": [
+      {
+        "title": "White House voluntary AI standards announcement expected July 7",
+        "summary": "Advanced talks with AI companies to finalize standards for frontier model releases",
+        "source": "BuildFastWithAI",
+        "url": "https://www.buildfastwithai.com/blogs/ai-news-today-july-3-2026"
+      },
+      {
+        "title": "US regulators propose bank-grade KYC for stablecoin issuers",
+        "summary": "Five agencies joint proposal under GENIUS Act; Circle USDC and Tether USDT under scrutiny",
+        "source": "InvestingNews",
+        "url": "https://investingnews.com/cryptocurrency-market-recap/"
+      }
+    ]
+  },
+  "crypto": {
+    "news": [
+      {
+        "title": "Citigroup cuts BTC 12-month forecast from $112K to $82K",
+        "summary": "Also lowered ETH target from $3,175 to $2,240; citing negative ETF flows and weaker investor appetite",
+        "source": "Bitcoin Foundation",
+        "url": "https://bitcoinfoundation.org/news/altcoins/top-july-2026-crypto-updates-is-crypto-crash-coming/"
+      },
+      {
+        "title": "BTC spot ETF outflows reach ~$7B over May-June",
+        "summary": "If ETFs keep bleeding capital, Bitcoin loses one of its strongest post-2024 demand engines",
+        "source": "OpenPR",
+        "url": "https://www.openpr.com/news/4567487/crypto-news-july-2026-where-capital-moves-after-three-red"
+      },
+      {
+        "title": "Binance halts EU operations after MiCA setback",
+        "summary": "Regulatory compliance issues under new EU Markets in Crypto-Assets regulation",
+        "source": "InvestingNews",
+        "url": "https://investingnews.com/cryptocurrency-market-recap/"
+      },
+      {
+        "title": "Ethereum Glamsterdam Devnet-5 testing underway",
+        "summary": "Public testnet deployment targeted for July or August; full upgrade H2 2026",
+        "source": "Crypto.com",
+        "url": "https://crypto.com/us/market-updates/best-crypto-july-2026"
+      }
+    ],
+    "funding": [
+      {
+        "company": "Exa",
+        "round": "Series C",
+        "amount": "$250M",
+        "summary": "AI + data infrastructure for crypto workflows, AI-finance convergence",
+        "source": "Cryip",
+        "url": "https://cryip.co/web3-crypto-fundraising-report-q2-2026/"
+      },
+      {
+        "company": "Reap",
+        "round": "M&A",
+        "amount": "$600M",
+        "summary": "Corporate credit and RWA integrations, crypto treasury solutions",
+        "source": "Cryip",
+        "url": "https://cryip.co/web3-crypto-fundraising-report-q2-2026/"
+      },
+      {
+        "company": "Q2 2026 Total",
+        "round": "252 deals",
+        "amount": "$7.73B",
+        "summary": "Driven by exchange infra, RWA platforms, AI, and seed-stage investment",
+        "source": "Cryip",
+        "url": "https://cryip.co/web3-crypto-fundraising-report-q2-2026/"
+      }
+    ],
+    "governance": [
+      {
+        "title": "GnosisDAO — GIP-151 treasury redemption passed",
+        "summary": "$223M treasury: GNO holders can redeem tokens for pro rata share of liquid assets. Passed with 215% quorum",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/a-223m-dao-vote-could-turn-governance-into-a-cash-out-button/"
+      },
+      {
+        "title": "ENS DAO — Foundation authority expansion proposal",
+        "summary": "Temp Check to expand Foundation's authority over ops, grants & fund management; centralization debate ongoing",
+        "source": "BitcoinWorld",
+        "url": "https://bitcoinworld.co.in/ens-dao-foundation-authority-proposal/"
+      },
+      {
+        "title": "CLARITY Act passage odds drop to 42%",
+        "summary": "Polymarket odds fell from 73% earlier in year; crypto regulatory clarity bill stalling",
+        "source": "OpenPR",
+        "url": "https://www.openpr.com/news/4567487/crypto-news-july-2026-where-capital-moves-after-three-red"
+      }
+    ]
+  }
+}
