@@ -1,0 +1,201 @@
+{
+  "date": "2026-07-13",
+  "market": {
+    "BTC": { "price": 64092.36, "change": -0.30 },
+    "ETH": { "price": 1820.05, "change": -0.27 },
+    "SOL": { "price": 77.50, "change": -0.66 },
+    "XRP": { "price": 1.10, "change": -1.48 }
+  },
+  "ai": {
+    "news": [
+      {
+        "title": "xAI releases Grok 4.5 with enhanced coding and agentic capabilities",
+        "summary": "1.5T-parameter MoE model trained on Cursor interaction data scored 83.3% on Terminal-Bench 2.1 using ~25% of the output tokens Opus 4.8 needs",
+        "source": "AI Release Tracker",
+        "url": "https://aireleasetracker.com/latest"
+      },
+      {
+        "title": "OpenAI launches GPT-5.6 model family: Sol, Terra and Luna",
+        "summary": "Sol is the flagship, most capable member; OpenAI boosts agentic performance for coding, biology and cybersecurity tasks",
+        "source": "Fingerlakes1",
+        "url": "https://www.fingerlakes1.com/2026/07/09/gpt-5-6-launch-set-for-thursday-as-openai-prepares-its-most-powerful-ai-model-yet/"
+      },
+      {
+        "title": "Microsoft launches Frontier Company with $2.5B commitment",
+        "summary": "New operating business focused on enterprise AI deployment, backed by 6,000 industry and engineering experts",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/02/microsoft-launches-its-own-ai-deployment-company-with-2-5-billion-commitment/"
+      },
+      {
+        "title": "Meta launches Muse image generation model",
+        "summary": "Integrated into Meta AI; supports photo restoration, style transformations, room restyling and product photography",
+        "source": "ZoneTechify",
+        "url": "https://www.zonetechify.com/blog/latest-ai-news-july-13-2026"
+      },
+      {
+        "title": "Figma acquires team behind vibe-coding app Bud",
+        "summary": "Deal brings coding and prototyping capabilities closer to Figma's design canvas as it expands into AI agents",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/07/figma-acquires-team-behind-a-vibe-coding-app/"
+      }
+    ],
+    "funding": [
+      {
+        "company": "Norm AI",
+        "round": "Series C",
+        "amount": "$120M",
+        "summary": "AI compliance/law startup hits unicorn valuation, led by Khosla Ventures",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/07/ai-law-startup-norm-raises-120m-hits-unicorn-valuation/"
+      },
+      {
+        "company": "Prime Intellect",
+        "round": "Series A",
+        "amount": "$130M",
+        "summary": "Decentralized AI training infrastructure startup raises to scale compute network",
+        "source": "TechStartups",
+        "url": "https://techstartups.com/2026/07/09/venture-capital-startup-funding-roundup-july-9-2026-sequoia-khosla-ventures-y-combinator-a16z-accel/"
+      },
+      {
+        "company": "Even Realities Technology",
+        "round": "Pre-Series B",
+        "amount": "$150M",
+        "summary": "AI smart-glasses hardware maker raises to scale production and R&D",
+        "source": "TechStartups",
+        "url": "https://techstartups.com/2026/07/06/venture-capital-startup-funding-roundup-july-6-2026/"
+      },
+      {
+        "company": "Tripo AI",
+        "round": "Series A extension",
+        "amount": "$150M",
+        "summary": "3D generative AI platform extends Series A as demand for AI-generated 3D assets grows",
+        "source": "TechStartups",
+        "url": "https://techstartups.com/2026/07/06/venture-capital-startup-funding-roundup-july-6-2026/"
+      },
+      {
+        "company": "Bespoke Labs",
+        "round": "Series A",
+        "amount": "$40M",
+        "summary": "AI infrastructure and developer tools for large-scale simulation and evaluation",
+        "source": "Crescendo AI",
+        "url": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups"
+      },
+      {
+        "company": "MindRank AI",
+        "round": "Series B",
+        "amount": "$52M",
+        "summary": "Molecule Arts drug-discovery AI platform backed by institutional and healthcare funds",
+        "source": "Fundup AI",
+        "url": "https://fundup.ai/recently-funded-startups"
+      }
+    ],
+    "policy": [
+      {
+        "title": "FTC seeks public comment on AI accuracy policy statement",
+        "summary": "Policy statement addresses suppression of accuracy in AI systems; comment period open until July 31, 2026",
+        "source": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/07/07/2026-13628/policy-statement-concerning-the-suppression-of-accuracy-in-artificial-intelligence-systems"
+      },
+      {
+        "title": "EU AI Act transparency rules take effect August 2026",
+        "summary": "New July action plan coordinates Member State, business and public-authority response to AI cybersecurity and resilience risks ahead of the Act's full application",
+        "source": "European Commission",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      },
+      {
+        "title": "US states have enacted 109 AI laws as of July 1, 2026",
+        "summary": "States also enacted 28 data center laws; several new laws restrict AI use by health insurers and AI-enabled dynamic pricing",
+        "source": "Tech Policy Press",
+        "url": "https://www.techpolicy.press/where-state-ai-legislation-stands-half-way-into-2026/"
+      }
+    ]
+  },
+  "crypto": {
+    "news": [
+      {
+        "title": "DeFi TVL slides to ~$70B, down 39% year-to-date",
+        "summary": "Decline driven by broad market correction and a surge in security exploits; only TRON and Hyperliquid grew among top-10 chains",
+        "source": "NewsBTC",
+        "url": "https://www.newsbtc.com/news/defi-total-value-locked-plunges-39-in-2026-as-yields-cool-down/"
+      },
+      {
+        "title": "Aave V3.7 launches on Monad, network TVL nears $450M",
+        "summary": "New EVM-compatible lending and borrowing market approved by Aave governance quickly surpasses $100M",
+        "source": "NFT Evening",
+        "url": "https://nftevening.com/aave-v3-7-launches-on-monad-network-tvl-nears-450m/"
+      },
+      {
+        "title": "Circle secures US national trust bank approval",
+        "summary": "USDC issuer receives final OCC approval to establish a federally supervised national trust bank",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/07/10/circle-secures-u-s-trust-bank-approval-in-crypto-expansion"
+      },
+      {
+        "title": "Congress races to advance Clarity Act before August recess",
+        "summary": "Updated Digital Asset Market Clarity Act combining Senate Banking and Agriculture committee bills may reach the floor week of July 20-27",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/07/09/newest-version-of-crypto-clarity-act-may-drop-as-soon-as-next-week-sources-say"
+      },
+      {
+        "title": "Bonzo Lend loses $9.05M in Supra oracle exploit on Hedera",
+        "summary": "Attacker exploited a verification flaw in a third-party oracle contract, part of a $35M week of DeFi hacks",
+        "source": "The Crypto Times",
+        "url": "https://www.cryptotimes.io/2026/07/12/crypto-loses-35m-in-a-week-bonkdao-bonzo-lend-summer-fi-hacked/"
+      }
+    ],
+    "funding": [
+      {
+        "company": "Paradigm",
+        "round": "Fund IV",
+        "amount": "$1.2B",
+        "summary": "Crypto VC firm's fourth fund broadens mandate to crypto, AI, decentralized compute and robotics/space",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/08/crypto-vc-firm-paradigm-raises-1-2b-to-invest-in-technical-frontier-startups/"
+      },
+      {
+        "company": "Gauntlet",
+        "round": "Series C",
+        "amount": "$125M",
+        "summary": "DeFi risk-curation and vault-management firm raises from sole investor SBI Holdings to expand into stablecoins, tokenization and institutional risk modeling",
+        "source": "The Block",
+        "url": "https://www.theblock.co/post/407723/tarun-chitra-gauntlet-125-million-series-c-funding-sbi-holdings"
+      },
+      {
+        "company": "EDX Markets",
+        "round": "Series C",
+        "amount": "$76M",
+        "summary": "Institutional crypto trading platform raises led by SBI Holdings to fund new products and international growth",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/07/07/edx-markets-raises-usd76-million-in-funding-round-led-by-sbi-holdings"
+      },
+      {
+        "company": "TrueDAO",
+        "round": "Strategic",
+        "amount": "$10M",
+        "summary": "AI-powered financial infrastructure project raises strategic funding to accelerate development",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/373223/truedao-raises-10-million-in-strategic-funding-to-accelerate-ai-powered-financial-infrastructure"
+      }
+    ],
+    "governance": [
+      {
+        "title": "BonkDAO — malicious proposal drains $20M treasury",
+        "summary": "Attacker accumulated dominant voting power on Solana's Realms platform and pushed a token-weighted proposal that passed with ~99.9% approval, exposing governance vulnerabilities",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/372862/solana-meme-coin-bonk-treasury-drained-20-million"
+      },
+      {
+        "title": "1inch — DAO Governance Operations and Support 2026 proposal",
+        "summary": "$200,000 treasury allocation funds proposal lifecycle management, delegate coordination and compliance monitoring for 2026",
+        "source": "1inch Governance Forum",
+        "url": "https://gov.1inch.network/t/1rc-2026-dao-governance-operations-and-support/925"
+      },
+      {
+        "title": "Scroll — Carroll Mechanisms governance research concludes",
+        "summary": "Six-month research and implementation program aimed at improving DAO decision-making and fair delegate rewards wraps up",
+        "source": "Scroll Governance",
+        "url": "https://gov.scroll.io/proposals/55373797422300173363986777521147073392704200977193756403817105312614658692283"
+      }
+    ]
+  }
+}
