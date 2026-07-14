@@ -1,0 +1,171 @@
+{
+  "date": "2026-07-14",
+  "market": {
+    "BTC": { "price": 62569.65, "change": -0.74 },
+    "ETH": { "price": 1784.21, "change": 0.02 },
+    "SOL": { "price": 74.98, "change": -2.03 },
+    "XRP": { "price": 1.07, "change": -0.95 }
+  },
+  "ai": {
+    "news": [
+      {
+        "title": "OpenAI proposes 5% US government equity stake worth ~$42.6B",
+        "summary": "Sam Altman pitched the idea directly to President Trump, Commerce Secretary Lutnick and Treasury Secretary Bessent, based on OpenAI's ~$852B valuation",
+        "source": "BuildFastWithAI",
+        "url": "https://www.buildfastwithai.com/blogs/ai-news-today-july-14-2026"
+      },
+      {
+        "title": "Sam Altman says space data centers won't be a serious business soon",
+        "summary": "Altman's comments clash publicly with Elon Musk over the viability of orbital compute infrastructure",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/13/sam-altmans-space-data-center-trash-talk-is-what-most-experts-already-believe/"
+      },
+      {
+        "title": "Google's SynthID deepfake detector debunks McConnell hoax image",
+        "summary": "Rare high-profile, real-world win for Google's AI-generated content detection system",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/08/googles-deepfake-detector-system-used-to-debunk-mcconnell-hoax-pic/"
+      },
+      {
+        "title": "~200 protesters march in San Francisco demanding AI labs halt development",
+        "summary": "Stop the AI Race-organized protest targets OpenAI, Anthropic and Google DeepMind over safety, jobs and environmental concerns",
+        "source": "KuCoin",
+        "url": "https://www.kucoin.com/news/flash/protesters-demand-openai-anthropic-and-google-deepmind-halt-ai-development"
+      },
+      {
+        "title": "Decentralized AI tokens Venice and Morpheus surge on Anthropic access restriction news",
+        "summary": "VVV gained ~14% and MOR ~21% after a US government order restricted access to Anthropic's models, highlighting thin, narrative-driven trading in the sector",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tag/decentralized-ai"
+      }
+    ],
+    "funding": [
+      {
+        "company": "KredosAi",
+        "round": "Series A",
+        "amount": "$7M",
+        "summary": "AI-powered collections platform using behavioral intelligence, led by BMW i Ventures, oversubscribed round",
+        "source": "The AI Insider",
+        "url": "https://theaiinsider.tech/2026/07/13/kredosai-raises-7m-series-a-funding-round/"
+      },
+      {
+        "company": "Venice AI",
+        "round": "Series A",
+        "amount": "$65M",
+        "summary": "Privacy-first, unrestricted AI access platform hits unicorn status; led by Dragonfly with Coinbase Ventures participating",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/01/venice-ai-becomes-a-unicorn-with-65m-series-a-as-its-privacy-first-ai-platform-takes-off/"
+      },
+      {
+        "company": "Higharc",
+        "round": "Series C",
+        "amount": "$95M",
+        "summary": "AI platform for homebuilding design-to-construction lifecycle, led by Insight Partners; total funding tops $170M",
+        "source": "PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/higharc-raises-95m-series-c-to-scale-ai-for-homebuilding-302814598.html"
+      }
+    ],
+    "policy": [
+      {
+        "title": "Illinois signs AI Safety Measures Act",
+        "summary": "Gov. Pritzker's law, modeled after California and New York bills, effectively sets a de facto national standard covering ~40% of the US AI market",
+        "source": "WTTW",
+        "url": "https://news.wttw.com/2026/07/06/pritzker-signs-landmark-ai-regulation-bill-aims-mitigate-risks"
+      },
+      {
+        "title": "EU Council delays AI Act high-risk system deadlines",
+        "summary": "Final green light given to push stand-alone high-risk AI system rules to December 2027 and embedded high-risk systems to August 2028",
+        "source": "Council of the EU",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+      },
+      {
+        "title": "UN Global Dialogue on AI Governance warns of 'catastrophic harm'",
+        "summary": "Geneva dialogue pushes member states toward coordinated international approaches to managing advanced AI risk",
+        "source": "UN News",
+        "url": "https://news.un.org/en/story/2026/07/1167862"
+      }
+    ]
+  },
+  "crypto": {
+    "news": [
+      {
+        "title": "Bitcoin holds near $62,600 as Iran conflict reignites and CPI looms",
+        "summary": "Trump reinstated the Hormuz blockade, pushing oil and rate-hike bets higher; markets await Tuesday's US CPI report and Fed Chair Warsh testimony",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/07/14/live-updates-bitcoin-holds-usd62-600-as-the-iran-conflict-reignites-and-cpi-looms"
+      },
+      {
+        "title": "US government moves $288M in seized bitcoin and ether to Coinbase Prime",
+        "summary": "Ether transferred directly while bitcoin was routed through fresh intermediary wallets",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/07/14/u-s-government-moves-usd288-million-in-seized-bitcoin-ether-to-coinbase-prime"
+      },
+      {
+        "title": "Solo miner earns $200,000 using $150 Bitaxe device",
+        "summary": "Low-power, credit-card-sized miner unexpectedly mined block 957,382, earning 3.1382 BTC against odds of roughly 1-in-18,000-years",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/07/14/solo-btc-miner-makes-usd200-000-using-usd150-equipment"
+      },
+      {
+        "title": "Ethereum's Pectra upgrade live on mainnet",
+        "summary": "Combined Prague execution and Electra consensus layer changes bring account abstraction improvements, higher validator stake limits and increased blob throughput",
+        "source": "DL News",
+        "url": "https://www.dlnews.com/articles/defi/what-defi-protocols-expect-in-2026/"
+      },
+      {
+        "title": "Solana and SBI Holdings partner to build Japan's on-chain stablecoin and RWA market",
+        "summary": "SBI Solana Global will support issuance of yen-denominated stablecoin JPYSC plus tokenized corporate bonds, commercial paper, funds and real estate",
+        "source": "Blockchain Reporter",
+        "url": "https://blockchainreporter.net/solana-and-sbi-holdings-advance-japans-stablecoin-and-rwa-market"
+      }
+    ],
+    "funding": [
+      {
+        "company": "Morpho",
+        "round": "Token round",
+        "amount": "$175M",
+        "summary": "DeFi lending protocol token round with participation from Japan's SBI Holdings",
+        "source": "Cryptonomist",
+        "url": "https://en.cryptonomist.ch/2026/07/13/japan-web3-investment-growth/"
+      },
+      {
+        "company": "Circle",
+        "round": "Arc token presale",
+        "amount": "$222M",
+        "summary": "USDC issuer's Arc token presale draws participation from SBI Holdings as part of broader Japan-crypto institutional push",
+        "source": "Cryptonomist",
+        "url": "https://en.cryptonomist.ch/2026/07/13/japan-web3-investment-growth/"
+      },
+      {
+        "company": "Digital Asset",
+        "round": "Strategic",
+        "amount": "$355M",
+        "summary": "Institutional blockchain infrastructure firm raises with SBI Holdings participation",
+        "source": "Cryptonomist",
+        "url": "https://en.cryptonomist.ch/2026/07/13/japan-web3-investment-growth/"
+      },
+      {
+        "company": "Bitbank",
+        "round": "M&A",
+        "amount": "$289M",
+        "summary": "SBI Holdings agrees to acquire Japanese crypto exchange Bitbank, deepening its digital-asset footprint",
+        "source": "Cryptonomist",
+        "url": "https://en.cryptonomist.ch/2026/07/13/japan-web3-investment-growth/"
+      }
+    ],
+    "governance": [
+      {
+        "title": "Jito DAO — protocol revenue directed to JTO buybacks and burns",
+        "summary": "Proposal directs all JTX income toward automatic JTO buybacks and token burns through 2027",
+        "source": "CoinGabbar",
+        "url": "https://www.coingabbar.com/en/crypto-currency-news/crypto-news-today-bitcoin-pi-coin-price-drops-jito-gains"
+      },
+      {
+        "title": "ENS DAO — Security Council renewal blocked, new council proposed",
+        "summary": "ENS founder used ~50% of active voting power to stop a Security Council renewal vote; a new eight-member council was immediately proposed with nominations closing July 3",
+        "source": "Cryptopolitan",
+        "url": "https://www.cryptopolitan.com/ens-dao-governance-reform-proposal-drama/"
+      }
+    ]
+  }
+}
