@@ -1,0 +1,112 @@
+{
+  "date": "2026-07-16",
+  "market": {
+    "BTC": { "price": 64134.51, "change": -0.57 },
+    "ETH": { "price": 1905.78, "change": 2.00 },
+    "SOL": { "price": 76.26, "change": -1.41 },
+    "XRP": { "price": 1.10, "change": 0.15 }
+  },
+  "ai": {
+    "news": [
+      {
+        "title": "Anthropic ships Claude Sonnet 5, its biggest release this month",
+        "summary": "New model brings stronger long-run coding, tool use and debugging at lower price ($2/$10 per million tokens, rising to $3/$15 after August 31)",
+        "source": "AI Flash Report",
+        "url": "https://aiflashreport.com/model-releases.html"
+      },
+      {
+        "title": "Satya Nadella warns enterprises they're 'paying twice' for AI",
+        "summary": "Microsoft CEO argues that if AI companies freely scrape the internet to train models, enterprises should get rights to study or distill those models in return",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/13/satya-nadella-has-issued-a-shocking-warning-to-companies-using-ai/"
+      },
+      {
+        "title": "SpaceX's Starship 13th test flight renews orbital AI data center debate",
+        "summary": "Analysts say orbital compute for AI training remains unprecedented in ambition but won't matter until launch costs fall much further",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/13/sam-altmans-space-data-center-trash-talk-is-what-most-experts-already-believe/"
+      },
+      {
+        "title": "AI agent sector market cap surpasses $25B",
+        "summary": "Surge in dedicated autonomous agent frameworks; AI agent crypto market (~$2B) projected to unlock up to $200B in addressable opportunity by 2030",
+        "source": "CryptoRank",
+        "url": "https://cryptorank.io/news/feed/7fb43-why-2-billion-ai-agent-crypto-market-cap-is-projected-to-reach-200-billion-by-2030"
+      },
+      {
+        "title": "Coinbase for Agents lets ChatGPT and Claude trade on users' behalf",
+        "summary": "New platform connects AI assistants to Coinbase accounts for autonomous trading, data access and eventually payments",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/06/11/coinbase-launches-ai-agent-accounts-that-can-trade-and-spend-on-your-behalf"
+      }
+    ],
+    "funding": [
+      {
+        "company": "PixVerse (AIsphere)",
+        "round": "Series C",
+        "amount": "$439M",
+        "summary": "AI video-generation startup's Series C extension led by Alibaba, valuation tops $2B; over 150M users",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/"
+      },
+      {
+        "company": "Chai Discovery",
+        "round": "Series C",
+        "amount": "$400M",
+        "summary": "AI-driven molecular design platform used by Lilly, Pfizer and Novartis; led by Index Ventures at $3.8B valuation",
+        "source": "Fierce Biotech",
+        "url": "https://www.fiercebiotech.com/biotech/chai-brews-400m-series-c-fuel-ai-used-lilly-novartis-and-pfizer"
+      },
+      {
+        "company": "TerraFirma",
+        "round": "Series A",
+        "amount": "$100M",
+        "summary": "AI infrastructure startup raise led by Kleiner Perkins",
+        "source": "Tech Startups",
+        "url": "https://techstartups.com/2026/07/08/venture-capital-startup-funding-roundup-july-8-2026/"
+      }
+    ],
+    "policy": []
+  },
+  "crypto": {
+    "news": [
+      {
+        "title": "Bitcoin nears $65,000 but two investor groups sell into the rally",
+        "summary": "Long-term holders capitulate on the bounce while recent buyers realize losses, potentially capping further upside despite softer inflation data",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/07/16/two-groups-of-bitcoin-investors-sell-on-the-rise-as-inflation-lifts-prices-to-nearly-usd65-000"
+      },
+      {
+        "title": "Ether outruns bitcoin as ETF inflows return, mostly to BlackRock's fund",
+        "summary": "ETH up ~11% over 7 days; spot ether ETFs added $96M in three days, heavily concentrated in BlackRock's low-fee ETHA while Grayscale's trust keeps bleeding",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/07/16/ether-outruns-bitcoin-as-etf-money-returns-almost-all-of-from-blackrock-s-fund"
+      },
+      {
+        "title": "Dormant bitcoin wallet from 2017 peak moves $383M",
+        "summary": "Address untouched for eight years transferred 5,908 BTC, reviving speculation about early-holder repositioning",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/07/16/a-bitcoin-wallet-dormant-since-the-2017-peak-just-moved-usd383-million"
+      },
+      {
+        "title": "Ostium loses up to $18-24M in oracle exploit, halts trading",
+        "summary": "Attacker gained control of an oracle signer key and submitted future-dated price reports to drain the OLP vault on Arbitrum; vault TVL fell ~72%",
+        "source": "The Block",
+        "url": "https://www.theblock.co/post/408450/ostium-pauses-trading-after-apparent-18-million-vault-exploit"
+      },
+      {
+        "title": "SBI Group to launch JPYSC stablecoin lending service",
+        "summary": "12-week fixed-term product via SBI VC Trade offers an initial 3% annual yield, part of Japan's push into on-chain stablecoin/RWA infrastructure",
+        "source": "The Block",
+        "url": "https://www.theblock.co/post/407988/sbi-jpysc-stablecoin-lending"
+      },
+      {
+        "title": "SEC sets July target for three 'Regulation Crypto' rulemaking proposals",
+        "summary": "Agenda covers crypto asset offerings, broker-dealer custody/capital requirements and market-structure amendments, with final rules unlikely before mid-2027",
+        "source": "The Block",
+        "url": "https://www.theblock.co/post/407468/sec-plans-crypto-rule-changes-for-exchanges-broker-dealers-2026-regulatory-agenda"
+      }
+    ],
+    "funding": [],
+    "governance": []
+  }
+}

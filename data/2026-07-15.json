@@ -1,0 +1,158 @@
+{
+  "date": "2026-07-15",
+  "market": {
+    "BTC": { "price": 64750.79, "change": 3.57 },
+    "ETH": { "price": 1874.42, "change": 4.89 },
+    "SOL": { "price": 77.54, "change": 2.91 },
+    "XRP": { "price": 1.10, "change": 3.52 }
+  },
+  "ai": {
+    "news": [
+      {
+        "title": "Apple Intelligence approved for launch in China with Alibaba's Qwen AI",
+        "summary": "China's Cyberspace Administration approved Apple's AI services integrated with Alibaba's Qwen model across iOS, iPadOS, macOS and visionOS",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/15/apple-intelligence-approved-for-launch-in-china-with-alibabas-qwen-ai/"
+      },
+      {
+        "title": "Thinking Machines Lab releases first open-weight model, Inkling",
+        "summary": "Mira Murati's startup bets against one-size-fits-all AI, letting outside developers download and modify the model directly",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/15/thinking-machines-amps-up-its-bet-against-one-size-fits-all-ai-with-its-first-open-model-inkling/"
+      },
+      {
+        "title": "Anthropic and Blackstone bet on AI implementation, not just models",
+        "summary": "Ode, the $1.5B AI implementation joint venture from Anthropic, Blackstone, Hellman & Friedman and Goldman Sachs, targets the next trillion-dollar AI business layer",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/"
+      },
+      {
+        "title": "Microsoft reportedly trains salespeople to talk down OpenAI and Anthropic",
+        "summary": "Sales meeting leaned on pitching efficiency and cost-effectiveness of Microsoft's own in-house models against rivals",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/15/microsoft-is-reportedly-training-salespeople-to-talk-down-openai-and-anthropic/"
+      },
+      {
+        "title": "China's AI anthropomorphic interactive services regulation takes effect",
+        "summary": "First binding rules globally targeting AI companion apps go live; platforms like Douyin and Qianwen delist user-created AI companions",
+        "source": "36Kr",
+        "url": "https://www.36kr.com/p/3896138695706497"
+      }
+    ],
+    "funding": [
+      {
+        "company": "Neko Health",
+        "round": "Series C",
+        "amount": "$700M",
+        "summary": "Tech-enabled preventive health platform using AI for non-invasive diagnostics, led by Lightspeed Venture Partners",
+        "source": "AI Funding Tracker",
+        "url": "https://aifundingtracker.com/ai-startup-funding-news-today/"
+      },
+      {
+        "company": "Emergent",
+        "round": "Series C",
+        "amount": "$130M",
+        "summary": "Indian AI coding startup becomes unicorn at $1.5B valuation just over a year after launch, led by Creaegis",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+      },
+      {
+        "company": "Oak",
+        "round": "Seed",
+        "amount": "$60M",
+        "summary": "Israeli AI-native identity management startup, led by Accel, CRV and Greylock Partners",
+        "source": "AI Funding Tracker",
+        "url": "https://aifundingtracker.com/ai-startup-funding-news-today/"
+      },
+      {
+        "company": "Senra Systems",
+        "round": "Series B",
+        "amount": "$65M",
+        "summary": "AI infrastructure startup raise led by Lowercarbon Capital",
+        "source": "AI Funding Tracker",
+        "url": "https://aifundingtracker.com/ai-startup-funding-news-today/"
+      },
+      {
+        "company": "Monumental",
+        "round": "Series B",
+        "amount": "$32M",
+        "summary": "AI robotics startup raise led by Khosla Ventures",
+        "source": "AI Funding Tracker",
+        "url": "https://aifundingtracker.com/ai-startup-funding-news-today/"
+      }
+    ],
+    "policy": [
+      {
+        "title": "China's Interim Measures for AI Anthropomorphic Interactive Services take effect",
+        "summary": "First binding global regulatory framework specifically targeting AI virtual companion and anthropomorphic interactive services",
+        "source": "36Kr",
+        "url": "https://www.36kr.com/p/3896138695706497"
+      },
+      {
+        "title": "EU sets December 2026 ban on AI-generated nude/deepfake imagery",
+        "summary": "As part of the July action plan, EU also plans a call to boost third-party AI model evaluation capacity, targeted operational by 2027",
+        "source": "European Commission",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      },
+      {
+        "title": "US states escalate AI companion chatbot regulation",
+        "summary": "State legislators introduced 100+ bills and enacted 14 laws targeting AI companion chatbots in 2026, the most active area of state AI regulation",
+        "source": "Tech Policy Press",
+        "url": "https://www.techpolicy.press/where-state-ai-legislation-stands-half-way-into-2026/"
+      }
+    ]
+  },
+  "crypto": {
+    "news": [
+      {
+        "title": "Bitcoin tops $65,000 as markets digest cooling inflation data",
+        "summary": "US June CPI fell 0.4% month-over-month, the largest drop in four years, cutting Fed rate-hike odds to 15-17% and lifting BTC, ETH, SOL and XRP as much as 5%",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/07/15/live-markets-bitcoin-ether-etfs-draw-inflows-as-majors-rise-as-much-as-5"
+      },
+      {
+        "title": "US Treasury freezes $131M in Iran-linked crypto wallets",
+        "summary": "OFAC sanctioned wallets tied to Iran's central bank and armed forces; Tether froze over $131M across four Tron addresses",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/373565/us-treasury-freezes-131-million-iran-crypto"
+      },
+      {
+        "title": "Ethereum Foundation undergoes its most significant reorganization in history",
+        "summary": "Smaller foundation, new leadership and a redefined mandate as the ecosystem grows increasingly reliant on independent organizations",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/07/15/a-timeline-of-the-ethereum-foundation-s-ongoing-shakeup"
+      },
+      {
+        "title": "DTCC begins first tokenized stock and Treasury production trades",
+        "summary": "JPMorgan, BlackRock and Goldman among nearly 40 financial firms and tech providers participating in the production trial",
+        "source": "The Block",
+        "url": "https://www.theblock.co/post/408419/dtcc-begins-first-tokenized-stock-and-treasury-production-trades-involving-jpmorgan-blackrock-and-goldman-wsj"
+      },
+      {
+        "title": "White House to hold high-level meeting on Clarity Act ethics section",
+        "summary": "Trump expected to meet with senators to work out the bill's most difficult remaining provision",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/07/15/high-level-white-house-meeting-said-to-be-planned-to-hash-out-clarity-act-ethics-section"
+      }
+    ],
+    "funding": [
+      {
+        "company": "Velocity",
+        "round": "Series A",
+        "amount": "$38M",
+        "summary": "Stablecoin-based treasury and settlement infrastructure for enterprises and financial institutions, led by Dragonfly and FirstMark",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/07/15/exclusive-cyclops-20-million-payment-companies-settlement-stablecoins/"
+      },
+      {
+        "company": "Cyclops",
+        "round": "Series A",
+        "amount": "$20M",
+        "summary": "Stablecoin settlement rails for payment companies, led by Nava Ventures with Circle and Coinbase Ventures participating",
+        "source": "PYMNTS",
+        "url": "https://www.pymnts.com/cryptocurrency/2026/cyclops-raises-20-million-dollars-scale-stablecoin-platform-payments-firms/"
+      }
+    ],
+    "governance": []
+  }
+}
